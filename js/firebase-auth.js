@@ -19,7 +19,7 @@ const USER_ROLES = {
   "q82813292@gmail.com": "PX",
   "sun4041098@gmail.com": "boss",
   "adgjl29951@gmail.com":"CU",
-   "sun4041098@gmail.com": "TY",
+   "panay86120219@gmail.com": "TY",
 };
 
 const ROLE_LABEL = {
