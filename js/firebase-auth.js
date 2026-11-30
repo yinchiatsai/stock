@@ -18,7 +18,8 @@ const USER_ROLES = {
   "goldenbird3265@gmail.com": "cing",
   "q82813292@gmail.com": "PX",
   "sun4041098@gmail.com": "boss",
-  "adgjl29951@gmail.com":"CU"
+  "adgjl29951@gmail.com":"CU",
+   "sun4041098@gmail.com": "TY",
 };
 
 const ROLE_LABEL = {
@@ -28,6 +29,7 @@ const ROLE_LABEL = {
   GJ: "光杰",
   PX: "姵璇",
   CU: "宸瑜",
+  TY: "婷媛",
   staff: "全員 / 美編"
 };
 
